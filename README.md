@@ -1,6 +1,6 @@
 # Advent of Code 2025
 
-[Advent of Code](https://www.adventofcode.com) is a yearly set of increasingly challenging DSA-flavored problems. It is very fun and I look forward to it every year.
+[Advent of Code](https://www.adventofcode.com/2025) is a yearly set of increasingly challenging DSA-flavored problems. It is very fun and I look forward to it every year.
 
 All of my solutions (and written reflections below) are hand-crafted, without the use of AI-generative tools. However, I do sometimes use these tools to help me understand unfamiliar algorithms.
 
